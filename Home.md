@@ -29,4 +29,4 @@ Russian [LitDevRu](http://litdev.co.uk/languages/LitDev.ru.zip) (Machine Transla
 French [LitDevFr](http://litdev.co.uk/languages/LitDev.fr.zip) (Machine Translation 1.2.16.0). 
 
 # Extended Small Basic Development Environment
-This is a Small Basic development environment (IDE) with debugger, extension management, extended editing as well as all of the features present in the standard Small Basic IDE.  More details and download can be found on GitHub.
+This is a Small Basic development environment (IDE) with debugger, extension management, extended editing as well as all of the features present in the standard Small Basic IDE.  More details and download can be found on [GitHub](https://github.com/litdev1/SB-IDE).
